@@ -18,6 +18,8 @@ RUN npm install && \
     npm prune --production && \
     rm -rf src
 
+# API_KEY is the path to the key file, not a secret value.
+# hadolint ignore=DL3064
 ENV NODE_ENV=production \
     PORT=3000 \
     API_KEY="/opt/api/sdre-e-updater.2024-02-05.private-key.pem" \
